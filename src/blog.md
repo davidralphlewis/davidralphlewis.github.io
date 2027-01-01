@@ -8,7 +8,7 @@ pagination:
   reverse: true
 ---
 
-[Categories](/posts/tag)
+[All Tags](/posts/tag)
 
 # All Blog posts
 
